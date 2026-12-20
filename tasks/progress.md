@@ -47,3 +47,12 @@
 - `portfolio/index.html`에 description·Open Graph·파비콘 추가, 캡처로 화면 확인
 - `README.md`에 Vercel 배포 방법 추가 (Root Directory = portfolio 필수)
 - 커밋 후 GitHub push — 실제 Vercel 배포는 사용자가 직접
+
+## 2026-12-20 — 루트 첫 화면 + 작업 파일 공개 차단
+- 루트 `index.html`(첫 화면) + `.vercelignore`(index.html·portfolio/만 배포) 추가
+- 배포 주소 claude-workspace-chi-dusky.vercel.app 확인: `/`·`/portfolio/` 200, 작업 파일 11개 모두 404
+- (이전 주소 -k9ng 는 DEPLOYMENT_NOT_FOUND — 사용자가 프로젝트 재생성/배포 삭제로 추정)
+
+## 2026-12-20 — 다크모드 토글
+- 두 페이지에 🌙/☀️ 버튼, 기기 설정 기본값 + 선택 기억, 번쩍임 방지
+- 캡처(밝은/다크/375px)와 자동 클릭 테스트로 확인
