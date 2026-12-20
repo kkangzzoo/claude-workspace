@@ -84,12 +84,12 @@
 
 # claude-workspace GitHub 업로드 (2026-12-20)
 
-> 상태: ⏸️ 계획 확인 대기
+> 상태: ✅ 완료
 > 계정: kkangzzoo (로그인 확인됨) / 레포: `claude-workspace` (private)
 
-- [ ] 1. `.gitignore` 만들기 — .env·키·인증서·credentials·*.bak·로그·.DS_Store·docs/resume_sample.pdf 제외
-- [ ] 2. `README.md` 폴더 구조 갱신 (기존 파일은 `README.md.bak`으로 백업 → .bak은 업로드 제외)
-- [ ] 3. `git init` → `git add` → **올라갈 파일 목록을 보여주고 확인**
-- [ ] 4. 첫 커밋 "Initial setup"
-- [ ] 5. `gh repo create claude-workspace --private` 로 만들고 push
-- [ ] 6. GitHub에서 private 여부·파일 목록 확인 → progress.md 기록
+- [x] 1. `.gitignore` 만들기 — .env·키·인증서·credentials·*.bak·로그·.DS_Store·docs/resume_sample.pdf 제외
+- [x] 2. `README.md` 폴더 구조 갱신 (기존 파일은 `README.md.bak`으로 백업 → .bak은 업로드 제외)
+- [x] 3. `git init` → `git add` → **올라갈 파일 목록을 보여주고 확인**
+- [x] 4. 첫 커밋 "Initial setup"
+- [x] 5. `gh repo create claude-workspace --private` 로 만들고 push
+- [x] 6. GitHub에서 private 여부·파일 목록 확인 → progress.md 기록

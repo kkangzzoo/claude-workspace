@@ -35,3 +35,9 @@
 - `portfolio/index.html` 생성 (HTML+CSS 한 파일, 반응형, 외부 라이브러리 없음)
 - 이름 kkangzzoo / 직업 기획자 (CLAUDE.md), 경력 3개·연락처는 예시 값(페이지에 '예시' 표기)
 - 1280px·375px 너비 화면 캡처로 레이아웃 확인 후 기본 브라우저로 열어줌
+
+## 2026-12-20 — GitHub 업로드
+- `.gitignore` 생성 (키·인증서·credentials·*.bak·*.log·.DS_Store·docs/resume_sample.pdf 제외)
+- `README.md` 폴더 구조 갱신 (이전 버전은 `README.md.bak`, 업로드 제외)
+- git 작성자: 이 폴더에만 kkangzzoo + GitHub noreply 이메일 설정
+- 커밋 "Initial setup" → private 레포 kkangzzoo/claude-workspace 에 push, 파일 10개·민감 파일 없음 확인
