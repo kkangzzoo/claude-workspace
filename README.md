@@ -12,6 +12,8 @@ claude-workspace/
 ├── 🤖 CLAUDE.md               ← Claude Code 지침서 (자동으로 읽힘)
 ├── 🚨 SECURITY.md             ← 키 노출 비상 매뉴얼
 ├── 🛡️ .gitignore               ← GitHub에 올리지 않을 파일 목록
+├── 🚫 .vercelignore            ← Vercel 배포에서 제외할 목록 (index.html·portfolio/만 공개)
+├── 🏠 index.html               ← 배포 사이트 첫 화면 → portfolio로 이동
 ├── 🌤️ weather.txt              ← 날씨·미세먼지 기록 (weather.py가 덧붙임)
 │
 ├── 📁 docs/                   ← 작업용 자료

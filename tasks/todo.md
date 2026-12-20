@@ -106,3 +106,16 @@
 - [x] 3. 로컬에서 페이지 다시 열어 깨짐 없는지 확인
 - [x] 4. `README.md`에 "Vercel 배포 방법" 섹션 추가 (Root Directory = portfolio 강조)
 - [x] 5. 커밋 후 GitHub에 push → Vercel이 가져갈 수 있게
+
+---
+
+# 루트 첫 화면 + 작업 파일 공개 차단 (2026-12-20)
+
+> 상태: 🔄 진행 중
+
+- [ ] 1. 루트 `index.html` (첫 화면) 만들기
+- [ ] 2. `.vercelignore` — index.html, portfolio/ 만 배포
+- [ ] 3. 로컬 캡처·링크 확인
+- [ ] 4. 커밋·push
+- [ ] 5. 배포 주소 재확인 (/ 200, 작업 파일 404)
+- [ ] 6. progress.md 기록

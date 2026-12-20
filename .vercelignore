@@ -1,0 +1,8 @@
+# Vercel 배포에서 제외할 파일 (GitHub에는 그대로 남음)
+# 원칙: 전부 제외하고, 공개할 것만 허용
+/*
+!/index.html
+!/portfolio
+
+# portfolio 안의 설정 파일은 공개할 필요 없음
+/portfolio/vercel.json
