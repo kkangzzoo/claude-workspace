@@ -93,3 +93,16 @@
 - [x] 4. 첫 커밋 "Initial setup"
 - [x] 5. `gh repo create claude-workspace --private` 로 만들고 push
 - [x] 6. GitHub에서 private 여부·파일 목록 확인 → progress.md 기록
+
+---
+
+# 포트폴리오 Vercel 배포 준비 (2026-12-20)
+
+> 상태: ✅ 완료
+> 배포(Vercel 연결·Deploy 클릭)는 사용자가 직접
+
+- [x] 1. `portfolio/vercel.json` 새로 만들기 — 빌드 없음(정적 사이트), 보안 헤더, 깔끔한 주소
+- [x] 2. `portfolio/index.html`에 공유용 정보 추가 — 설명(description), 링크 미리보기(Open Graph), 파비콘(이모지)
+- [x] 3. 로컬에서 페이지 다시 열어 깨짐 없는지 확인
+- [x] 4. `README.md`에 "Vercel 배포 방법" 섹션 추가 (Root Directory = portfolio 강조)
+- [x] 5. 커밋 후 GitHub에 push → Vercel이 가져갈 수 있게

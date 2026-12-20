@@ -41,3 +41,9 @@
 - `README.md` 폴더 구조 갱신 (이전 버전은 `README.md.bak`, 업로드 제외)
 - git 작성자: 이 폴더에만 kkangzzoo + GitHub noreply 이메일 설정
 - 커밋 "Initial setup" → private 레포 kkangzzoo/claude-workspace 에 push, 파일 10개·민감 파일 없음 확인
+
+## 2026-12-20 — 포트폴리오 Vercel 배포 준비
+- `portfolio/vercel.json` 생성 (정적 사이트, 보안 헤더, cleanUrls)
+- `portfolio/index.html`에 description·Open Graph·파비콘 추가, 캡처로 화면 확인
+- `README.md`에 Vercel 배포 방법 추가 (Root Directory = portfolio 필수)
+- 커밋 후 GitHub push — 실제 Vercel 배포는 사용자가 직접

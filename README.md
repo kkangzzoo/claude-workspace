@@ -18,7 +18,8 @@ claude-workspace/
 │   └── 📊 sample_sales.csv    ← 매출 분석 연습용 데이터
 │
 ├── 📁 portfolio/              ← 포트폴리오 웹페이지
-│   └── 🌐 index.html          ← 더블클릭하면 브라우저로 열림
+│   ├── 🌐 index.html          ← 더블클릭하면 브라우저로 열림
+│   └── ▲ vercel.json          ← Vercel 배포 설정
 │
 ├── 📁 scripts/                ← 자동화 스크립트
 │   └── 🐍 weather.py          ← 성동구·영등포구 날씨/미세먼지 저장
@@ -61,6 +62,30 @@ claude-workspace/
 | `portfolio/index.html` | 포트폴리오 페이지 (경력·연락처는 예시 값) | 나 / Claude |
 | `tasks/todo.md` | 할 일 | 나 / Claude |
 | `tasks/progress.md` | 한 일 기록 | Claude가 덧붙임 |
+
+---
+
+## ▲ 포트폴리오 Vercel 배포 방법
+
+> ⚠️ **Root Directory를 반드시 `portfolio`로 지정하세요.**
+> 지정하지 않으면 `CLAUDE.md`, `SECURITY.md`, `tasks/` 까지 인터넷에 공개됩니다.
+
+1. [vercel.com](https://vercel.com) 접속 → **Continue with GitHub** 로 로그인
+2. **Add New… → Project** 클릭
+3. `kkangzzoo/claude-workspace` 옆 **Import** 클릭
+   - 레포가 안 보이면 **Adjust GitHub App Permissions** 에서 이 레포 접근 허용
+4. 설정 화면에서:
+   | 항목 | 값 |
+   |---|---|
+   | **Root Directory** | **`portfolio`** ← Edit 눌러서 선택 (가장 중요!) |
+   | Framework Preset | Other |
+   | Build Command | 비워 두기 |
+   | Output Directory | 비워 두기 |
+5. **Deploy** 클릭 → 1분 안에 `https://<프로젝트명>.vercel.app` 주소 발급
+6. **배포 후 확인:** `https://<주소>/CLAUDE.md` 를 열어서 **404(없는 페이지)** 가 나오면 정상
+   - 내용이 보이면 Root Directory 설정이 잘못된 것 → 즉시 프로젝트 Settings에서 수정
+
+이후에는 GitHub에 push할 때마다 Vercel이 자동으로 다시 배포합니다.
 
 ---
 
