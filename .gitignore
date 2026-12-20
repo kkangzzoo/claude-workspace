@@ -1,0 +1,23 @@
+# ── 🔑 비밀 키·인증 정보 (절대 업로드 금지) ──
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+credentials*
+*accessKeys*
+
+# ── 💾 백업·임시 파일 ──
+*.bak
+*.tmp
+
+# ── 📜 실행 기록(로그) ──
+*.log
+
+# ── 🍎 Mac 시스템 파일 ──
+.DS_Store
+
+# ── 📄 개인정보·저작권 우려 파일 ──
+docs/resume_sample.pdf

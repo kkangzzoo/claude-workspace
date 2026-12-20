@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>kkangzzoo — 기획자 포트폴리오</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f7f9;
+      --text: #1a1d23;
+      --muted: #5b6270;
+      --line: #e4e7ec;
+      --accent: #2f6fed;
+      --accent-soft: #eaf1fe;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+    /* 상단 메뉴 */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.9);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 60px; }
+    nav .logo { font-weight: 700; color: var(--text); text-decoration: none; }
+    nav ul { display: flex; gap: 22px; list-style: none; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+    nav a:hover { color: var(--accent); }
+
+    /* 소개 */
+    .hero { padding: 96px 0 72px; }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+      font-size: 14px; font-weight: 600; margin-bottom: 18px;
+    }
+    .hero h1 { font-size: clamp(36px, 7vw, 56px); line-height: 1.15; letter-spacing: -0.02em; }
+    .hero h1 span { color: var(--accent); }
+    .hero p { margin-top: 20px; font-size: 18px; color: var(--muted); max-width: 600px; }
+    .btns { margin-top: 32px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 10px;
+      font-weight: 600; text-decoration: none; font-size: 15px;
+    }
+    .btn.primary { background: var(--accent); color: #fff; }
+    .btn.primary:hover { background: #2259c9; }
+    .btn.ghost { border: 1px solid var(--line); color: var(--text); }
+    .btn.ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* 공통 섹션 */
+    section { padding: 64px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 28px; letter-spacing: -0.01em; margin-bottom: 8px; }
+    .sub { color: var(--muted); margin-bottom: 32px; }
+
+    /* 자기소개 강점 */
+    .strengths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { background: var(--surface); border-radius: var(--radius); padding: 22px; }
+    .card h3 { font-size: 17px; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 15px; }
+
+    /* 경력 */
+    .timeline { display: flex; flex-direction: column; gap: 16px; }
+    .job {
+      display: grid; grid-template-columns: 170px 1fr; gap: 24px;
+      border: 1px solid var(--line); border-radius: var(--radius); padding: 24px;
+    }
+    .job .period { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+    .job h3 { font-size: 18px; }
+    .job .company { color: var(--accent); font-weight: 600; font-size: 15px; margin-bottom: 10px; }
+    .job ul { padding-left: 18px; color: var(--muted); font-size: 15px; }
+    .job li + li { margin-top: 4px; }
+    .note { margin-top: 16px; font-size: 13px; color: var(--muted); }
+
+    /* 연락처 */
+    .contact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .contact a {
+      display: block; padding: 22px; border-radius: var(--radius);
+      border: 1px solid var(--line); text-decoration: none; color: var(--text);
+      transition: border-color .15s, transform .15s;
+    }
+    .contact a:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .contact .label { font-size: 13px; color: var(--muted); }
+    .contact .value { font-weight: 600; margin-top: 4px; overflow-wrap: anywhere; }
+
+    footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+
+    /* 휴대폰·태블릿 */
+    @media (max-width: 720px) {
+      nav ul { gap: 14px; }
+      nav a { font-size: 14px; }
+      .hero { padding: 64px 0 48px; }
+      .hero p { font-size: 16px; }
+      section { padding: 48px 0; }
+      .strengths, .contact { grid-template-columns: 1fr; }
+      .job { grid-template-columns: 1fr; gap: 6px; padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#">kkangzzoo</a>
+      <ul>
+        <li><a href="#about">소개</a></li>
+        <li><a href="#career">경력</a></li>
+        <li><a href="#contact">연락처</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <span class="badge">기획자 · Planner</span>
+      <h1>안녕하세요,<br><span>kkangzzoo</span>입니다.</h1>
+      <p>사람과 문제를 먼저 이해하고, 그다음 해결책을 설계하는 기획자입니다. 요즘은 Claude Code로 반복 업무를 자동화하며 일하는 방식을 새로 만들어 가고 있어요.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">연락하기</a>
+        <a class="btn ghost" href="#career">경력 보기</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>자기소개</h2>
+      <p class="sub">이렇게 일합니다.</p>
+      <div class="strengths">
+        <div class="card">
+          <h3>문제 정의부터</h3>
+          <p>무엇을 만들지보다 왜 만드는지를 먼저 정리합니다.</p>
+        </div>
+        <div class="card">
+          <h3>쉽게 설명하기</h3>
+          <p>어려운 내용도 누구나 이해할 수 있는 말로 풀어 씁니다.</p>
+        </div>
+        <div class="card">
+          <h3>작게, 꾸준히</h3>
+          <p>한 번에 크게보다 작은 성공을 쌓아 결과를 만듭니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="career">
+    <div class="wrap">
+      <h2>경력 사항</h2>
+      <p class="sub">지금까지 해온 일들입니다.</p>
+      <div class="timeline">
+        <article class="job">
+          <div class="period">2024.03 – 현재</div>
+          <div>
+            <h3>서비스 기획 매니저</h3>
+            <div class="company">예시회사 A</div>
+            <ul>
+              <li>모바일 앱 신규 기능 기획 및 출시 일정 관리</li>
+              <li>사용자 인터뷰를 바탕으로 개선 과제 도출</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="period">2022.01 – 2024.02</div>
+          <div>
+            <h3>업무 프로세스 기획</h3>
+            <div class="company">예시회사 B</div>
+            <ul>
+              <li>사내 보고 절차를 정리해 반복 업무 시간 단축</li>
+              <li>부서 간 협업 가이드 문서 작성</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="period">2020.03 – 2021.12</div>
+          <div>
+            <h3>기획 어시스턴트</h3>
+            <div class="company">예시회사 C</div>
+            <ul>
+              <li>시장 조사 및 경쟁사 분석 자료 작성</li>
+              <li>프로젝트 회의록·일정 관리 지원</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <p class="note">※ 위 경력은 예시입니다. 실제 내용으로 바꿔 주세요.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>연락처</h2>
+      <p class="sub">함께 일하고 싶다면 편하게 연락 주세요.</p>
+      <div class="contact">
+        <a href="mailto:hello@example.com">
+          <div class="label">이메일</div>
+          <div class="value">hello@example.com</div>
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener">
+          <div class="label">GitHub</div>
+          <div class="value">github.com/your-id</div>
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">
+          <div class="label">LinkedIn</div>
+          <div class="value">linkedin.com/in/your-id</div>
+        </a>
+      </div>
+      <p class="note">※ 연락처는 예시 값입니다. 실제 정보로 바꿔 주세요.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">© 2026 kkangzzoo</div>
+  </footer>
+
+</body>
+</html>
